@@ -4,17 +4,11 @@ body {
     background-color: #fff;
 }
 
-.container {
-    max-width: 1158px;
-    padding: 0 15px;
-    margin: 0 auto;
-}
-
 ul,
 ol {
     list-style-type: none;
-    padding: 0;
     margin: 0;
+    padding: 0;
 }
 
 h1,
@@ -31,15 +25,27 @@ a {
     text-decoration: none;
 }
 
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    max-width: 1158px;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
 .sr-only {
     position: absolute;
-    white-space: nowrap;
     width: 1px;
     height: 1px;
-    overflow: hidden;
+    margin: -1px;
     border: 0;
     padding: 0;
-    clip: rect(0 0 0 0);
+    white-space: nowrap;
     clip-path: inset(100%);
-    margin: -1px;
+    clip: rect(0 0 0 0);
+    overflow: hidden;
 }

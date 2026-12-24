@@ -1,4 +1,4 @@
-<!doctype html>
+<!Doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -18,17 +18,16 @@
       href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:wght@100..900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./css/common.css" />
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
     <!-- #region-Header -->
-    <header class="page-header" id="header">
+    <header class="page-header">
       <div class="container header-container">
-        <a class="logo header-logo" href="./index.html"
-          >Web<span class="logo-part">Studio</span></a
-        >
         <nav class="header-nav">
+          <a class="logo header-logo" href="./index.html"
+            >Web<span class="logo-part">Studio</span></a
+          >
           <ul class="nav-list">
             <li class="nav-item">
               <a class="nav-link current" href="./index.html">Studio</a>
@@ -37,10 +36,11 @@
               <a class="nav-link" href="#portfolio">Portfolio</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#footer">Contacts</a>
+              <a class="nav-link" href="#">Contacts</a>
             </li>
           </ul>
         </nav>
+
         <address class="address">
           <ul class="address-list">
             <li class="address-item">
@@ -61,7 +61,7 @@
 
     <main>
       <!-- #region-Hero -->
-      <section class="page-hero" id="hero">
+      <section class="page-hero">
         <div class="container hero-container">
           <h1 class="hero-text">Effective Solutions for Your Business</h1>
           <button class="hero-btn" type="button">Order Service</button>
@@ -70,7 +70,7 @@
       <!-- #endregion-Hero -->
 
       <!-- #region-Features -->
-      <section class="page-features" id="features">
+      <section class="page-features">
         <div class="container features-container">
           <h2 class="sr-only">Our Features</h2>
           <ul class="features-list">
@@ -128,16 +128,17 @@
       <!-- #endregion-Features -->
 
       <!-- #region-Team -->
-      <section class="page-team" id="team">
+      <section class="page-team">
         <div class="container team-container">
           <h2 class="our-team">Our Team</h2>
           <ul class="team-list">
             <li class="team-item">
               <img
+                class="team-image"
                 src="./images/team-1.jpg"
                 alt="Mark Guerrero"
-                height="260"
                 width="264"
+                height="260"
               />
               <div class="team-card-container">
                 <h3 class="team-name">Mark Guerrero</h3>
@@ -146,9 +147,8 @@
                   <li class="team-social-item">
                     <a
                       class="team-social-link"
-                      href="https://www.instagram.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="#"
+                      aria-label="Instagram"
                     >
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
@@ -156,36 +156,21 @@
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://x.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="Twitter">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://www.facebook.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="Facebook">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://www.linkedin.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="LinkedIn">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
                       </svg>
@@ -196,10 +181,11 @@
             </li>
             <li class="team-item">
               <img
+                class="team-image"
                 src="./images/team-2.jpg"
                 alt="Tom Ford"
-                height="260"
                 width="264"
+                height="260"
               />
               <div class="team-card-container">
                 <h3 class="team-name">Tom Ford</h3>
@@ -208,9 +194,8 @@
                   <li class="team-social-item">
                     <a
                       class="team-social-link"
-                      href="https://www.instagram.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="#"
+                      aria-label="Instagram"
                     >
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
@@ -218,36 +203,21 @@
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://x.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="Twitter">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://www.facebook.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="Facebook">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://www.linkedin.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="LinkedIn">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
                       </svg>
@@ -258,10 +228,11 @@
             </li>
             <li class="team-item">
               <img
+                class="team-image"
                 src="./images/team-3.jpg"
                 alt="Camila Garcia"
-                height="260"
                 width="264"
+                height="260"
               />
               <div class="team-card-container">
                 <h3 class="team-name">Camila Garcia</h3>
@@ -270,9 +241,8 @@
                   <li class="team-social-item">
                     <a
                       class="team-social-link"
-                      href="https://www.instagram.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="#"
+                      aria-label="Instagram"
                     >
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
@@ -280,36 +250,21 @@
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://x.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="Twitter">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://www.facebook.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="Facebook">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://www.linkedin.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="LinkedIn">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
                       </svg>
@@ -320,10 +275,11 @@
             </li>
             <li class="team-item">
               <img
+                class="team-image"
                 src="./images/team-4.jpg"
                 alt="Daniel Wilson"
-                height="260"
                 width="264"
+                height="260"
               />
               <div class="team-card-container">
                 <h3 class="team-name">Daniel Wilson</h3>
@@ -332,9 +288,8 @@
                   <li class="team-social-item">
                     <a
                       class="team-social-link"
-                      href="https://www.instagram.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="#"
+                      aria-label="Instagram"
                     >
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
@@ -342,36 +297,21 @@
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://x.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="Twitter">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-twitter"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://www.facebook.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="Facebook">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="team-social-item">
-                    <a
-                      class="team-social-link"
-                      href="https://www.linkedin.com/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
+                    <a class="team-social-link" href="#" aria-label="LinkedIn">
                       <svg class="team-social-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
                       </svg>
@@ -517,7 +457,7 @@
     </main>
 
     <!-- #region-Footer -->
-    <footer class="page-footer" id="footer">
+    <footer class="page-footer">
       <div class="container footer-container">
         <div class="footer-brand">
           <a class="logo footer-logo" href="./index.html"
@@ -525,7 +465,7 @@
           >
           <p class="footer-info">
             Increase the flow of customers and sales for your business with
-            digital marketing сamp; growth solutions.
+            digital marketing &amp; growth solutions.
           </p>
         </div>
 
@@ -533,48 +473,28 @@
           <p class="footer-social-title">Social media</p>
           <ul class="footer-social-list">
             <li class="footer-social-item">
-              <a
-                class="footer-social-link"
-                href="https://www.instagram.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a class="footer-social-link" href="#" aria-label="Instagram">
                 <svg class="footer-social-icon" width="24" height="24">
                   <use href="./images/icons.svg#icon-instagram"></use>
                 </svg>
               </a>
             </li>
             <li class="footer-social-item">
-              <a
-                class="footer-social-link"
-                href="https://x.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a class="footer-social-link" href="#" aria-label="Twitter">
                 <svg class="footer-social-icon" width="24" height="24">
                   <use href="./images/icons.svg#icon-twitter"></use>
                 </svg>
               </a>
             </li>
             <li class="footer-social-item">
-              <a
-                class="footer-social-link"
-                href="https://www.facebook.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a class="footer-social-link" href="#" aria-label="Facebook">
                 <svg class="footer-social-icon" width="24" height="24">
                   <use href="./images/icons.svg#icon-facebook"></use>
                 </svg>
               </a>
             </li>
             <li class="footer-social-item">
-              <a
-                class="footer-social-link"
-                href="https://www.linkedin.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a class="footer-social-link" href="#" aria-label="LinkedIn">
                 <svg class="footer-social-icon" width="24" height="24">
                   <use href="./images/icons.svg#icon-linkedin"></use>
                 </svg>
@@ -582,8 +502,131 @@
             </li>
           </ul>
         </div>
+
+        <div class="footer-subscribe">
+          <p class="footer-subscribe-title">Subscribe</p>
+          <form class="footer-form">
+            <label class="footer-form-label" for="subscribe-email">
+              <span class="sr-only">E-mail</span>
+              <input
+                class="footer-form-input"
+                type="email"
+                id="subscribe-email"
+                name="subscribe-email"
+                placeholder="E-mail"
+                required
+              />
+            </label>
+            <button class="footer-form-btn" type="submit">
+              Subscribe
+              <svg class="footer-form-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-send"></use>
+              </svg>
+            </button>
+          </form>
+        </div>
       </div>
     </footer>
     <!-- #endregion-Footer -->
+
+    <!-- #region-Modal -->
+    <div class="backdrop">
+      <div class="modal">
+        <button class="modal-close-btn" type="button" aria-label="Close modal">
+          <svg class="modal-close-icon" width="8" height="8">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+
+        <p class="modal-title">
+          Leave your contacts and we will call you back
+        </p>
+
+        <form class="modal-form">
+          <div class="modal-field">
+            <label class="modal-label" for="user-name">Name</label>
+            <div class="modal-input-wrap">
+              <input
+                class="modal-input"
+                type="text"
+                id="user-name"
+                name="user-name"
+                required
+              />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#icon-person"></use>
+              </svg>
+            </div>
+          </div>
+
+          <div class="modal-field">
+            <label class="modal-label" for="user-phone">Phone</label>
+            <div class="modal-input-wrap">
+              <input
+                class="modal-input"
+                type="tel"
+                id="user-phone"
+                name="user-phone"
+                required
+              />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#icon-phone"></use>
+              </svg>
+            </div>
+          </div>
+
+          <div class="modal-field">
+            <label class="modal-label" for="user-email">Email</label>
+            <div class="modal-input-wrap">
+              <input
+                class="modal-input"
+                type="email"
+                id="user-email"
+                name="user-email"
+                required
+              />
+              <svg class="modal-input-icon" width="18" height="24">
+                <use href="./images/icons.svg#icon-email"></use>
+              </svg>
+            </div>
+          </div>
+
+          <div class="modal-field modal-field-comment">
+            <label class="modal-label" for="user-comment">Comment</label>
+            <textarea
+              class="modal-textarea"
+              id="user-comment"
+              name="user-comment"
+              placeholder="Text input"
+            ></textarea>
+          </div>
+
+          <div class="modal-checkbox">
+            <input
+              class="modal-checkbox-input sr-only"
+              type="checkbox"
+              id="user-privacy"
+              name="user-privacy"
+              value="true"
+              required
+            />
+            <label class="modal-checkbox-label" for="user-privacy">
+              <span class="modal-checkbox-custom">
+                <svg class="modal-checkbox-icon" width="10" height="8">
+                  <use href="./images/icons.svg#icon-check"></use>
+                </svg>
+              </span>
+              <span>
+                I accept the terms and conditions of the
+                <a class="modal-privacy-link" href="#">Privacy Policy</a>
+              </span>
+            </label>
+          </div>
+
+          <button class="modal-submit-btn" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+    <!-- #endregion-Modal -->
   </body>
 </html>
