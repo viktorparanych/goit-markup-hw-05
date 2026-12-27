@@ -30,10 +30,6 @@
     color: #f4f4fd;
 }
 
-.footer-social {
-    margin-right: 80px;
-}
-
 .footer-social-title,
 .footer-subscribe-title {
     font-weight: 500;
@@ -74,6 +70,10 @@
     fill: #f4f4fd;
 }
 
+.footer-subscribe {
+    margin-left: auto;
+}
+
 .footer-form {
     display: flex;
     gap: 24px;
@@ -89,7 +89,7 @@
     box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
     outline: transparent;
     font-size: 12px;
-    line-height: 2;
+    line-height: 1.17;
     letter-spacing: 0.04em;
     color: #fff;
     transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
